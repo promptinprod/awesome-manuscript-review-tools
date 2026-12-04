@@ -31,6 +31,7 @@ More than **50% of manuscript submissions are rejected without peer review** —
 | [Penelope.ai](https://penelope.ai) | Journal compliance | $10–$20/check | Journal-specific formatting checks | Yes | DOCX, LaTeX | ~40 |
 | [Reviewer3](https://reviewer3.com) | AI peer review | $9.99/review | Simulates peer reviewer feedback | Yes | PDF, DOCX | — |
 | [PaperReview.ai](https://paperreview.ai) | AI peer review | Free beta | Rapid structured review simulation | No | PDF | — |
+| [CheckPaper](https://checkpaper.app) | AI peer review | Free 5/week / membership | Runs a script for each key claim (recomputed tables, rerun code, references looked up) | Yes | arXiv ID, PDF, LaTeX, code repo | ~17 claims/paper |
 | [Thesify](https://thesify.ai) | Thesis review | $29/mo | Thesis-specific structure & argument checks | Yes | DOCX, PDF | ~15 |
 | [Scite](https://scite.ai) | Citation intelligence | Free / $20/mo | Smart citation context (supporting vs. contrasting) | Yes | — | — |
 | [SciSpace](https://typeset.io) | Writing assistant | Free / $12/mo | AI chat over papers; journal templates | Yes | PDF, DOCX | — |
@@ -123,6 +124,13 @@ Tools that generate mock reviewer feedback before actual submission.
 - **Price:** Free (beta)
 - **Formats:** PDF
 - **Best for:** Quick feedback on a draft without cost commitment.
+
+### [CheckPaper](https://checkpaper.app)
+
+- **What it does:** Writes an OpenReview style review in which each claim the paper rests on is checked by a script it runs (recomputed tables and p-values, re-derived formulas, rerun released code, references looked up on Crossref and arXiv), with every finding linked to its script.
+- **Price:** Free (5 reviews per week); paid membership for more
+- **Formats:** arXiv ID, PDF, LaTeX source, code repository
+- **Best for:** Authors of quantitative or ML papers who want the numbers and code checked before submission.
 
 ### [Thesify](https://thesify.ai)
 
